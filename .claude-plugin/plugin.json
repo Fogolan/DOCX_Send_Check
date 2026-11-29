@@ -8,6 +8,10 @@
   },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/Fogolan/DOCX_Send_Check",
+  "documentationUrl": "https://github.com/Fogolan/DOCX_Send_Check/blob/main/README.md",
+  "supportUrl": "https://github.com/Fogolan/DOCX_Send_Check/issues",
+  "privacyPolicyUrl": "https://github.com/Fogolan/DOCX_Send_Check/blob/main/PRIVACY.md",
   "keywords": [
     "docx",
     "Microsoft Word",
