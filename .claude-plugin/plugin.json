@@ -1,0 +1,21 @@
+{
+  "name": "docx-send-check",
+  "displayName": "DOCX Send Check",
+  "version": "0.1.0",
+  "description": "Check a folder of Word documents before sharing. Flag comments, tracked changes, hidden text markers, and author metadata in Claude Cowork.",
+  "author": {
+    "name": "Fogolan"
+  },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "docx",
+    "Microsoft Word",
+    "document inspection",
+    "track changes",
+    "document comments",
+    "hidden text",
+    "author metadata",
+    "document review"
+  ]
+}
