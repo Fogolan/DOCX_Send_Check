@@ -24,7 +24,18 @@ The report shows finding types and counts. The revision count refers to stored X
 
 ## Data handling
 
-The skill inspects the files selected in Cowork and displays the report in the active session. See the [Privacy Policy](PRIVACY.md) for details.
+The skill reads selected files in Cowork and displays only file names, finding counts, and property labels in the active session. It performs the inspection with the session's built-in archive and XML readers. It leaves the documents untouched and has no separate service or storage. See the [Privacy Policy](PRIVACY.md) for how Cowork handles session data.
+
+## Open XML compatibility
+
+These standard namespace identifiers are used only for matching XML names. The inspection treats them as text identifiers.
+
+| Namespace | Identifier |
+| --- | --- |
+| Transitional WordprocessingML | `http://schemas.openxmlformats.org/wordprocessingml/2006/main` |
+| Strict WordprocessingML | `http://purl.oclc.org/ooxml/wordprocessingml/main` |
+| Dublin Core elements | `http://purl.org/dc/elements/1.1/` |
+| Open Packaging Conventions core properties | `http://schemas.openxmlformats.org/package/2006/metadata/core-properties` |
 
 ## License
 

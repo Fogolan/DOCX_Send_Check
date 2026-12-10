@@ -8,8 +8,8 @@ When you run an inspection, the skill reads selected `.docx` file names and Open
 
 ## Processing and retention
 
-The skill relies on Cowork's file access and sandbox. Its own retention is zero. It has no separate backend, telemetry, or external connector. Cowork can process files and retain session data according to its mode and your account settings. In cloud sessions, Cowork can copy connected local files to its service for processing. [Cowork file access and cloud sessions](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile)
+The skill relies on Cowork's file access and sandbox. Its own retention is zero. It has no separate backend, telemetry, or external connector. Cowork processes files and retains session data according to the active mode and account preferences. In cloud sessions, Cowork can copy connected local files to its service for processing.
 
 ## Contact
 
-For privacy questions, contact the maintainers through [GitHub Issues](https://github.com/Fogolan/DOCX_Send_Check/issues).
+For privacy questions, use the support contact on the plugin's directory listing.

@@ -1,7 +1,7 @@
 {
   "name": "docx-send-check",
   "displayName": "DOCX Send Check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check a folder of Word documents before sharing. Flag comments, tracked changes, hidden text markers, and author metadata in Claude Cowork.",
   "author": {
     "name": "Fogolan"
