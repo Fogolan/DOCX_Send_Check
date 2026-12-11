@@ -12,4 +12,4 @@ The skill relies on Cowork's file access and sandbox. Its own retention is zero.
 
 ## Contact
 
-For privacy questions, use the support contact on the plugin's directory listing.
+For privacy questions, contact Fogolan through the DOCX Send Check issue tracker on GitHub.
